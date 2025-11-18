@@ -1,0 +1,3 @@
+Model,Accuracy,Precision (Positive),Recall (Positive),F1-Score (Positive)
+Frequency-Based (lemmatized),0.869,0.8575581395348837,0.885,0.8710629921259843
+Word Embedding (GloVe),0.8045,0.8135942327497425,0.79,0.8016235413495687

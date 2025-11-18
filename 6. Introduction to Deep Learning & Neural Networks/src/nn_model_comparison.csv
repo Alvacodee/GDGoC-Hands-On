@@ -1,0 +1,6 @@
+Model,Test Accuracy,Weighted F1-Score,Training Iterations,Architecture,Activation,Alpha (L2)
+"Baseline (128, 64) - Adam",0.9740740740740741,0.9740113952944107,84,"(128, 64)",relu,0.0001
+"Early Stopping (128, 64) - Adam",0.9574074074074074,0.9574539692785726,25,"(128, 64)",relu,0.0001
+"SGD Optimizer (128, 64)",0.912962962962963,0.9111015937143018,87,"(128, 64)",relu,0.0001
+Best GridSearchCV,0.9462962962962963,0.946318547648518,37,"(64, 32)",relu,0.01
+TensorFlow/Keras,0.9814814925193787,0.9815140395718551,79,"(64, 32)",relu,0.01
